@@ -1,0 +1,90 @@
+========================================================================
+COMPLETE PROJECT STARTUP COMMANDS
+========================================================================
+
+This project has 3 components:
+1. Flask Application (Faculty Module) - Port 5000
+2. Django Application (Exam Portal) - Port 8000
+3. Next.js Frontend - Port 3000
+
+========================================================================
+ONE-TIME SETUP (Run Once)
+========================================================================
+
+1. Setup Flask:
+   cd D:\faculty\automated_faculty
+   pip install -r requirements.txt
+   python database/create_tables.py
+
+2. Setup Django:
+   cd D:\faculty\automated_faculty\Student_Exam_Management_System\Student_management
+   pip install -r requirements.txt
+   python manage.py makemigrations
+   python manage.py migrate
+   python manage.py seed_faculty
+
+3. Setup Frontend:
+   cd D:\faculty\automated_faculty\Student_Exam_Management_System\frontend
+   npm install
+
+========================================================================
+START ALL COMPONENTS (Run in 3 separate terminals)
+========================================================================
+
+TERMINAL 1 - Flask:
+   cd D:\faculty\automated_faculty
+   python app.py
+   → Access: http://localhost:5000
+
+TERMINAL 2 - Django:
+   cd D:\faculty\automated_faculty\Student_Exam_Management_System\Student_management
+   python manage.py runserver
+   → Access: http://127.0.0.1:8000
+
+TERMINAL 3 - Next.js:
+   cd D:\faculty\automated_faculty\Student_Exam_Management_System\frontend
+   npm run dev
+   → Access: http://localhost:3000
+
+========================================================================
+OR USE THE STARTUP SCRIPT (Windows PowerShell)
+========================================================================
+
+   cd D:\faculty\automated_faculty
+   .\start_all.ps1
+
+This will open 3 separate PowerShell windows, one for each service.
+
+========================================================================
+VERIFY FACULTY SEEDING
+========================================================================
+
+   cd D:\faculty\automated_faculty\Student_Exam_Management_System\Student_management
+   python verify_seed.py
+
+Expected: 188 faculty members seeded successfully
+
+========================================================================
+DEFAULT LOGIN CREDENTIALS
+========================================================================
+
+Django Admin:
+   Username: Kgkite
+   Password: Kite@2025
+
+Faculty Login (after seeding):
+   Faculty ID: Any faculty_id from seeded data (e.g., 904753.0)
+   Password: faculty@12345
+
+========================================================================
+ACCESS URLs
+========================================================================
+
+Flask Application:        http://localhost:5000
+Django API:               http://127.0.0.1:8000
+Django Admin Panel:       http://127.0.0.1:8000/admin
+Next.js Frontend:         http://localhost:3000
+Frontend Admin Login:     http://localhost:3000/admin/login
+
+========================================================================
+

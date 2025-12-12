@@ -1,0 +1,12 @@
+--- Checking d:\faculty\automated_faculty\database\faculty_data.xlsx ---
+                                         0     1         2                     3       4                                       5               6           7              8                              9
+0            KGISL INSTITUTE OF TECHNOLOGY   NaN       NaN                   NaN     NaN                                     NaN             NaN         NaN            NaN                            NaN
+1                       TOTAL STAFF  LIST    NaN       NaN                   NaN     NaN                                     NaN             NaN         NaN            NaN                            NaN
+2                                     S.NO  S.NO  EMP CODE                  NAME  GENDER                                    DEPT     DESIGNATION         DOJ  MOBILE NUMBER                   KITE MAIL ID
+3  ARTIFICIAL INTELLIGENCE  & DATA SCIENCE   NaN       NaN                   NaN     NaN                                     NaN             NaN         NaN            NaN                            NaN
+4                                        1     1    904753           Dr.KANNAN.R       M  Artificial Intelligence & Data Science  DEAN COMPUTING  02.01.2025     9360575490        kannan.rsr@kgkite.ac.in
+5                                        2     2    905072        Dr.KUMARESAN.T       M  Artificial Intelligence & Data Science   PROFESSOR&HOD  10.06.2025     9585032610       kumaresan.t@kgkite.ac.in
+6                                        3     3    902644         Mr.MOHANRAJ.S       M  Artificial Intelligence & Data Science       ASST.PROF  06.09.2021     9942415654       mohanraj.sg@kgkite.ac.in
+7                                        4     4    902209          Mr.SATHISH.R       M  Artificial Intelligence & Data Science       ASST.PROF  18.06.2018     9791406167         r.sathish@kgkite.ac.in
+8                                        5     5    902858          Ms.SUGANYA.T       F  Artificial Intelligence & Data Science       ASST.PROF  25.07.2022     9688008283         suganya.t@kgkite.ac.in
+9                                        6     6    903144  Ms.JASMINE SARANYA.P       F  Artificial Intelligence & Data Science       ASST.PROF  22.05.2023     9578399880  jasminesaranya.p@kgkite.ac.in

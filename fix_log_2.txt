@@ -1,0 +1,23 @@
+Current availability records: 535
+Running allocate_single_hall.py...
+--- Running allocate_single_hall.py ---
+Target Hall: H01 (ID: 1)
+Found 5 exam dates: ['2025-12-15', '2025-12-22', '2025-12-29', '2026-01-05', '2026-01-12']
+Found 98 eligible faculty
+Cleared existing assignments for H01
+Assigned Ms.KANAGA DURGA.M to 2025-12-15 Morning
+Assigned Mr.MADHAN.M to 2025-12-15 Evening
+Assigned Mr.MOHANRAJ.S to 2025-12-22 Morning
+Assigned Ms.SRIPRIYA T to 2025-12-22 Evening
+Assigned Ms.KAMALA.V to 2025-12-29 Morning
+Assigned Dr.DEEPA.S to 2025-12-29 Evening
+Assigned Mr.JOHN CLEMENT DANIEL.B to 2026-01-05 Morning
+Assigned Dr.SURESH KUMAR.S to 2026-01-05 Evening
+Assigned Dr.RAJKUMAR.P to 2026-01-12 Morning
+Assigned Ms.RAJARAJESWARI.K to 2026-01-12 Evening
+
+✅ Created 10 allocations for H01
+Total rows in DB for H01: 10
+
+--- Verifying Assignments ---
+Total assignments: 12

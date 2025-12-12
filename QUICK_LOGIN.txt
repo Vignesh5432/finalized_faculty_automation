@@ -1,0 +1,58 @@
+========================================================================
+QUICK LOGIN CREDENTIALS - COPY & PASTE
+========================================================================
+
+COMMANDS TO START PROJECT:
+---------------------------
+
+Option 1 (Recommended):
+  cd D:\faculty\automated_faculty
+  .\start_all.ps1
+
+Option 2 (Manual):
+  Terminal 1: cd D:\faculty\automated_faculty\Student_Exam_Management_System\Student_management
+               python manage.py runserver
+  
+  Terminal 2: cd D:\faculty\automated_faculty\Student_Exam_Management_System\frontend
+               npm run dev
+
+========================================================================
+LOGIN CREDENTIALS
+========================================================================
+
+1. ADMIN LOGIN
+   URL: http://localhost:3000/admin/login
+   Username: Kgkite
+   Password: Kite@2025
+
+2. FACULTY LOGIN
+   URL: http://localhost:3000
+   Email/ID: kannan.rsr@kgkite.ac.in (or any faculty email/ID)
+   Password: faculty@12345
+   
+   Sample Faculty:
+   - Email: mohanraj.sg@kgkite.ac.in, ID: 902644.0
+   - Email: kumaresan.t@kgkite.ac.in, ID: 905072.0
+   - Email: suganya.t@kgkite.ac.in, ID: 902858.0
+   All use password: faculty@12345
+
+3. STUDENT LOGIN
+   URL: http://localhost:3000
+   Register Number: 711724UAM113
+   Date of Birth: 2002-05-15
+   
+   Other Sample Students:
+   - Register: 711724UAM139, DOB: 2002-07-20
+   - Register: 711724UAM101, DOB: 2001-09-10
+   
+   Note: Date format must be YYYY-MM-DD
+
+========================================================================
+SETUP STUDENT DATA (If needed)
+========================================================================
+
+  cd D:\faculty\automated_faculty\Student_Exam_Management_System\Student_management
+  python manage.py init_db
+
+========================================================================
+

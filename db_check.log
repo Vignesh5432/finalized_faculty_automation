@@ -1,0 +1,10 @@
+--- ASSIGNMENTS ---
+Total rows: 4
+(1047, 1, '109', 'Mr.MAHENDRAN.S', '2026-01-05', 'Morning')
+(1048, 1, '65', 'Ms.SIVARANJANI.V', '2026-01-05', 'Evening')
+(1049, 2, '95', 'Ms.ANUSHA.S', '2026-01-05', 'Evening')
+(1050, 2, '104', 'Dr.KAMALAKANNAN.S', '2026-01-05', 'Morning')
+
+--- HALLS ---
+(1, 'H01', 1)
+(2, 'H02', 1)

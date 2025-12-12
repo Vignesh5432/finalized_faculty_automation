@@ -1,0 +1,27 @@
+--- Running seed_availability.py ---
+Found 107 faculty members
+Cleared existing availability records
+Inserted 535 availability records (107 faculty × 5 dates)
+Faculty availability table now has 535 records
+
+Sample availability records:
+  ID 1080: Dr.KANNAN.R on 2025-12-15 - Available: 1
+  ID 1081: Dr.KANNAN.R on 2025-12-22 - Available: 1
+  ID 1082: Dr.KANNAN.R on 2025-12-29 - Available: 1
+  ID 1083: Dr.KANNAN.R on 2026-01-05 - Available: 1
+  ID 1084: Dr.KANNAN.R on 2026-01-12 - Available: 1
+  ID 1085: Dr.KUMARESAN.T on 2025-12-15 - Available: 1
+  ID 1086: Dr.KUMARESAN.T on 2025-12-22 - Available: 1
+  ID 1087: Dr.KUMARESAN.T on 2025-12-29 - Available: 1
+  ID 1088: Dr.KUMARESAN.T on 2026-01-05 - Available: 1
+  ID 1089: Dr.KUMARESAN.T on 2026-01-12 - Available: 1
+
+ERROR running seed_availability.py:
+Traceback (most recent call last):
+  File "D:\faculty\automated_faculty\seed_availability.py", line 61, in <module>
+    print('\u2705 Availability seeding complete')
+  File "C:\Users\vigne\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+

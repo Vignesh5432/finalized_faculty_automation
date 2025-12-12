@@ -1,0 +1,15 @@
+Found 2 available halls
+Found 98 faculty members (HODs excluded)
+Cleared existing faculty assignments
+
+Total available slots: 4 (2 halls  2 sessions)
+Faculty to assign: 98
+
+Warning: Not enough slots for all faculty
+Traceback (most recent call last):
+  File "D:\faculty\automated_faculty\seed_single_allocation.py", line 85, in <module>
+    print(f'\n\u2705 Created {assignments} single allocations')
+  File "C:\Users\vigne\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>

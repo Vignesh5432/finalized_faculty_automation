@@ -1,0 +1,10 @@
+--- Checking d:\faculty\automated_faculty\data\faculty.csv ---
+[d:\faculty\automated_faculty\data\faculty.csv] is a ZIP file (or XLSX/DOCX).
+Successfully read as Excel.
+Columns: ['KGISL INSTITUTE OF TECHNOLOGY', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9']
+First row: {'KGISL INSTITUTE OF TECHNOLOGY': 'TOTAL STAFF  LIST ', 'Unnamed: 1': nan, 'Unnamed: 2': nan, 'Unnamed: 3': nan, 'Unnamed: 4': nan, 'Unnamed: 5': nan, 'Unnamed: 6': nan, 'Unnamed: 7': nan, 'Unnamed: 8': nan, 'Unnamed: 9': nan}
+--- Checking d:\faculty\automated_faculty\database\faculty_data.xlsx ---
+[d:\faculty\automated_faculty\database\faculty_data.xlsx] is a ZIP file (or XLSX/DOCX).
+Successfully read as Excel.
+Columns: ['KGISL INSTITUTE OF TECHNOLOGY', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9']
+First row: {'KGISL INSTITUTE OF TECHNOLOGY': 'TOTAL STAFF  LIST ', 'Unnamed: 1': nan, 'Unnamed: 2': nan, 'Unnamed: 3': nan, 'Unnamed: 4': nan, 'Unnamed: 5': nan, 'Unnamed: 6': nan, 'Unnamed: 7': nan, 'Unnamed: 8': nan, 'Unnamed: 9': nan}
